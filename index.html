@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>키룽 월드 — Kiroong World</title>
+<meta name="description" content="키룽이 동네를 걷고, 꽃을 줍고, 무언가를 만드는 하루. 채은이 만든 캐릭터 키룽과 그의 세계.">
+<meta property="og:title" content="키룽 월드">
+<meta property="og:description" content="키룽이 동네를 걷고, 꽃을 줍고, 무언가를 만드는 하루.">
+<meta property="og:image" content="https://kiroongworld.com/img/4_playground.jpg">
+<meta property="og:url" content="https://kiroongworld.com/">
+<link rel="canonical" href="https://kiroongworld.com/">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="vendor/model-viewer.min.js"></script>
+</head>
+<body>
+
+<header class="bar">
+  <a class="mark" href="#top">Kiroong World</a>
+  <nav aria-label="주 메뉴">
+    <a href="#character">캐릭터</a>
+    <a href="#game">게임</a>
+    <a href="#world">세계</a>
+    <a href="#play">놀이</a>
+    <a href="#about">정보</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 01 Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Character &amp; Game</p>
+      <h1>키룽</h1>
+      <p class="lede">동네를 걷고,<br>꽃을 줍고,<br>무언가를 만드는 하루.</p>
+      <p class="credit">Character 채은<br>Game <em>키룽이의 동네 산책</em> — 개발 중</p>
+    </div>
+    <div class="hero-stage">
+      <model-viewer id="mv"
+        src="model/kiroong.glb"
+        alt="키룽 3D 모델"
+        camera-controls
+        disable-zoom
+        autoplay
+        animation-name="standing_relax"
+        camera-orbit="-20deg 82deg auto"
+        field-of-view="27deg"
+        min-field-of-view="16deg"
+        shadow-intensity="0.7"
+        shadow-softness="1"
+        exposure="1.05"
+        interaction-prompt="none"
+        loading="eager"></model-viewer>
+      <ul class="anims" id="anims" aria-label="동작 고르기">
+        <li><button class="on" data-a="standing_relax">서 있기</button></li>
+        <li><button data-a="walk">걷기</button></li>
+        <li><button data-a="run">달리기</button></li>
+        <li><button data-a="dig">줍기</button></li>
+        <li><button data-a="clap">손뼉</button></li>
+      </ul>
+      <p class="hint">드래그해서 돌려 볼 수 있어요</p>
+    </div>
+  </section>
+
+  <!-- 02 Statement -->
+  <section class="statement">
+    <p>싸우지 않는 게임. 지도 위의 실제 동네에서 시작해 흙길을 따라 해바라기 밭, 오리 연못, 도토리 숲으로 이어지는 작고 조용한 세계를 만들고 있습니다.</p>
+  </section>
+
+  <!-- 03 Character -->
+  <section class="char" id="character">
+    <div class="sec-head">
+      <span class="no">01</span>
+      <h2>캐릭터</h2>
+    </div>
+    <div class="char-grid">
+      <div class="char-copy">
+        <p>키룽은 채은이 만든 캐릭터입니다. 연두색 머리에 새싹 하나, 풀색 후드와 꽃으로 엮은 화관이 기본 차림이에요. 걸을 때마다 새싹이 흔들리고, 꽃을 모으면 화관이 점점 풍성해집니다.</p>
+        <dl class="spec">
+          <div><dt>키</dt><dd>1.6 m (게임 내 기준)</dd></div>
+          <div><dt>제작</dt><dd>채은</dd></div>
+          <div><dt>모델</dt><dd>3D, 리깅 완료</dd></div>
+          <div><dt>동작</dt><dd>서 있기 · 걷기 · 달리기 · 줍기 · 손뼉</dd></div>
+          <div><dt>소품</dt><dd>꽃 화관 (직접 만들어서 착용)</dd></div>
+        </dl>
+      </div>
+      <figure class="char-fig">
+        <img src="img/13_friends.jpg" alt="동네 친구들이 나란히 서 있는 장면" loading="lazy">
+        <figcaption><span>Plate 01</span>동네 친구들 — 지우, 하준, 서아, 도윤, 민서</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 04 Game / Gallery -->
+  <section class="game" id="game">
+    <div class="sec-head">
+      <span class="no">02</span>
+      <h2>키룽이의 동네 산책</h2>
+      <p class="sec-note">Godot 4 · Windows · 개발 중</p>
+    </div>
+
+    <figure class="plate wide">
+      <img src="img/4_playground.jpg" alt="놀이터 앞에 서 있는 키룽" loading="lazy">
+      <figcaption><span>Plate 02</span>놀이터 — 정글짐, 그네, 시소, 미끄럼틀</figcaption>
+    </figure>
+
+    <div class="plate-row a">
+      <figure class="plate">
+        <img src="img/6_duck_pond.jpg" alt="오리 연못" loading="lazy">
+        <figcaption><span>Plate 03</span>오리 연못</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="img/5_forest.jpg" alt="도토리 숲" loading="lazy">
+        <figcaption><span>Plate 04</span>도토리 숲</figcaption>
+      </figure>
+    </div>
+
+    <div class="plate-row b">
+      <figure class="plate">
+        <img src="img/7_escape_room.jpg" alt="방탈출 카페 곰돌이의 방" loading="lazy">
+        <figcaption><span>Plate 05</span>방탈출 카페 — 곰돌이의 방</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="img/8_fishing.jpg" alt="지하 실내 낚시터" loading="lazy">
+        <figcaption><span>Plate 06</span>지하 실내 낚시터</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 05 World -->
+  <section class="world" id="world">
+    <div class="sec-head">
+      <span class="no">03</span>
+      <h2>세계</h2>
+    </div>
+    <div class="world-grid">
+      <figure class="plate map">
+        <img src="img/16_bigmap.jpg" alt="게임 속 종암동 지도" loading="lazy">
+        <figcaption><span>Plate 07</span>게임 속 지도 — 지도 데이터 © OpenStreetMap 기여자</figcaption>
+      </figure>
+      <div class="world-copy">
+        <p>배경은 서울 종암동 일대입니다. 실제 지도 데이터로 건물과 길을 세우고, 그 바깥으로 계속 걸어 나가면 상상 속 풍경이 이어집니다. 보이지 않는 벽은 없어요.</p>
+        <ol class="places">
+          <li><span>01</span>종암동 — 아파트 단지, 초등학교, 상가</li>
+          <li><span>02</span>해바라기 밭과 풍차</li>
+          <li><span>03</span>무지개 꽃밭과 회전목마, 관람차</li>
+          <li><span>04</span>오리 연못과 큰 나무 그네</li>
+          <li><span>05</span>도토리 숲과 버섯 집</li>
+          <li><span>06</span>방탈출 카페와 지하 낚시터</li>
+        </ol>
+        <p class="small">마을버스를 타면 정류장 사이를 순간 이동할 수 있어요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 Play -->
+  <section class="play" id="play">
+    <div class="sec-head">
+      <span class="no">04</span>
+      <h2>놀이와 만들기</h2>
+    </div>
+    <div class="play-grid">
+      <div>
+        <h3>친구들과 하는 놀이</h3>
+        <ul class="rows">
+          <li><b>꼬마야 꼬마야</b><span>단체 줄넘기</span></li>
+          <li><b>무궁화 꽃이 피었습니다</b><span>술래 몰래 다가가기</span></li>
+          <li><b>숨바꼭질</b><span>건물과 나무 뒤를 찾아요</span></li>
+          <li><b>술래잡기</b><span>동그라미 안에서 달리기</span></li>
+          <li><b>딱지치기</b><span>힘 조절, 번갈아 세 번</span></li>
+          <li><b>방탈출</b><span>곰돌이의 방, 할 때마다 바뀌는 답</span></li>
+          <li><b>낚시</b><span>붕어에서 황금 잉어까지</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>만들 수 있는 것</h3>
+        <ul class="rows">
+          <li><b>꽃반지</b><span>꽃 2</span></li>
+          <li><b>꽃 화분</b><span>돌멩이, 꽃</span></li>
+          <li><b>돌탑</b><span>돌멩이 4</span></li>
+          <li><b>돌멩이 친구</b><span>돌멩이, 반짝 돌, 꽃</span></li>
+          <li><b>꽃다발</b><span>꽃 5</span></li>
+          <li><b>반짝 목걸이</b><span>반짝 돌 3, 튤립</span></li>
+          <li><b>화관</b><span>꽃 5, 네잎클로버 — 키룽이 쓸 수 있어요</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 About -->
+  <section class="about" id="about">
+    <div class="sec-head">
+      <span class="no">05</span>
+      <h2>정보</h2>
+    </div>
+    <dl class="facts">
+      <div><dt>플랫폼</dt><dd>Windows (Xbox 패드 지원)</dd></div>
+      <div><dt>엔진</dt><dd>Godot 4</dd></div>
+      <div><dt>상태</dt><dd>개발 중 — 출시일 미정</dd></div>
+      <div><dt>등급 느낌</dt><dd>싸우는 장면 없음, 누구나</dd></div>
+      <div><dt>연락</dt><dd><a href="mailto:hello@kiroongworld.com">hello@kiroongworld.com</a></dd></div>
+    </dl>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Kiroong World</span>
+  <span>kiroongworld.com</span>
+  <span>지도 데이터 © OpenStreetMap 기여자 (ODbL)</span>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
