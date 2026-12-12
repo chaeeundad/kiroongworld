@@ -28,6 +28,7 @@
     <a href="#game">게임</a>
     <a href="#world">세계</a>
     <a href="#play">놀이</a>
+    <a href="#download">내려받기</a>
     <a href="#about">정보</a>
   </nav>
 </header>
@@ -40,7 +41,7 @@
       <p class="eyebrow">Character &amp; Game</p>
       <h1>키룽</h1>
       <p class="lede">동네를 걷고,<br>꽃을 줍고,<br>무언가를 만드는 하루.</p>
-      <p class="credit">Character 채은<br>Game <em>키룽이의 동네 산책</em> — 개발 중</p>
+      <p class="credit">Character 채은<br>Game <em>키룽이의 동네 산책</em> — <a href="#download">체험판 내려받기</a></p>
     </div>
     <div class="hero-stage">
       <model-viewer id="mv"
@@ -103,7 +104,7 @@
     <div class="sec-head">
       <span class="no">02</span>
       <h2>키룽이의 동네 산책</h2>
-      <p class="sec-note">Godot 4 · Windows · 개발 중</p>
+      <p class="sec-note">Godot 4 · Windows · macOS · 체험판</p>
     </div>
 
     <figure class="plate wide">
@@ -175,7 +176,9 @@
           <li><b>숨바꼭질</b><span>건물과 나무 뒤를 찾아요</span></li>
           <li><b>술래잡기</b><span>동그라미 안에서 달리기</span></li>
           <li><b>딱지치기</b><span>힘 조절, 번갈아 세 번</span></li>
-          <li><b>방탈출</b><span>곰돌이의 방, 할 때마다 바뀌는 답</span></li>
+          <li><b>방탈출</b><span>테마 4가지, 할 때마다 바뀌는 답</span></li>
+          <li><b>그네 멀리뛰기</b><span>높이 굴려서 슝! 친구들과 랭킹</span></li>
+          <li><b>영어학원</b><span>초4~중2, 듣고 읽고 쓰고 말하기</span></li>
           <li><b>낚시</b><span>붕어에서 황금 잉어까지</span></li>
         </ul>
       </div>
@@ -194,16 +197,46 @@
     </div>
   </section>
 
+  <!-- 06 Download -->
+  <section class="download" id="download">
+    <div class="sec-head">
+      <span class="no">05</span>
+      <h2>내려받기</h2>
+      <p class="sec-note">체험판 v1.0 · 무료</p>
+    </div>
+    <div class="play-grid">
+      <div>
+        <h3>내 컴퓨터에 맞는 판을 골라요</h3>
+        <ul class="rows dl">
+          <li><a href="download/Kiroong-Windows-64bit.zip" download><b>Windows 64비트</b></a><span>대부분의 Windows 10·11 PC · 61MB</span></li>
+          <li><a href="download/Kiroong-Windows-ARM64.zip" download><b>Windows ARM64</b></a><span>스냅드래곤 노트북 (Copilot+ PC 등) · 52MB</span></li>
+          <li><a href="download/Kiroong-Windows-32bit.zip" download><b>Windows 32비트</b></a><span>오래된 32비트 Windows · 62MB</span></li>
+          <li><a href="download/Kiroong-macOS.zip" download><b>macOS</b></a><span>애플 실리콘(M1~) · 인텔 맥 모두, macOS 11 이상 · 84MB</span></li>
+        </ul>
+        <p class="small">잘 모르겠으면 <b>Windows 64비트</b>를 받으세요. Xbox 패드도 쓸 수 있어요.
+          <a href="download/SHA256SUMS.txt">파일 확인값(SHA-256)</a></p>
+      </div>
+      <div>
+        <h3>처음 켤 때</h3>
+        <ul class="rows">
+          <li><b>Windows</b><span>압축을 풀고 「키룽이의 동네 산책.exe」를 실행해요. 파란 「Windows의 PC 보호」 창이 뜨면 「추가 정보 → 실행」을 눌러요.</span></li>
+          <li><b>macOS</b><span>압축을 풀어 앱을 「응용 프로그램」 폴더로 옮긴 뒤, 앱을 <b>Control-클릭 → 열기</b>. 그래도 안 열리면 「시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기」.</span></li>
+          <li><b>사양</b><span>Vulkan(Windows) 또는 Metal(macOS)을 지원하는 그래픽 카드. 느리면 게임 안에서 G 키로 그래픽을 낮춰요.</span></li>
+          <li><b>저장</b><span>진행 상황은 컴퓨터에 저장돼요. 인터넷이 없어도 돼요.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- 07 About -->
   <section class="about" id="about">
     <div class="sec-head">
-      <span class="no">05</span>
-      <h2>정보</h2>
+      <span class="no">06</span>      <h2>정보</h2>
     </div>
     <dl class="facts">
-      <div><dt>플랫폼</dt><dd>Windows (Xbox 패드 지원)</dd></div>
+      <div><dt>플랫폼</dt><dd>Windows · macOS (Xbox 패드 지원)</dd></div>
       <div><dt>엔진</dt><dd>Godot 4</dd></div>
-      <div><dt>상태</dt><dd>개발 중 — 출시일 미정</dd></div>
+      <div><dt>상태</dt><dd>체험판 v1.0 — 계속 만들고 있어요</dd></div>
       <div><dt>등급 느낌</dt><dd>싸우는 장면 없음, 누구나</dd></div>
       <div><dt>연락</dt><dd><a href="mailto:hello@kiroongworld.com">hello@kiroongworld.com</a></dd></div>
     </dl>
@@ -215,6 +248,7 @@
   <span>© 2026 Kiroong World</span>
   <span>kiroongworld.com</span>
   <span>지도 데이터 © OpenStreetMap 기여자 (ODbL)</span>
+  <span>영어 문장 © <a href="https://tatoeba.org">Tatoeba</a> (CC BY 2.0 FR)</span>
 </footer>
 
 <script src="main.js"></script>

@@ -190,3 +190,10 @@ h3 { font-family: var(--serif); font-weight: 400; font-size: 18px; margin-bottom
   .sec-note { display: none; }
   .anims { flex-wrap: wrap; }
 }
+
+/* 내려받기 */
+.download { padding-bottom: 40px; }
+.rows.dl a b { border-bottom: 1px solid var(--leaf); }
+.rows.dl a:hover b { color: var(--leaf); }
+.download .small a { color: var(--mute); text-decoration: underline; }
+.credit a { color: var(--leaf); }
